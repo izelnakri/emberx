@@ -60,7 +60,7 @@
     "qunitx": "^1.4.1",
     "qunitx-cli": "^0.42.0",
     "rsvp": "^4.8.5",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "browserslist": [
     "last 2 Chrome versions",
